@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 
-import { mergeSort } from "./mergeSort.js";
+import { mergeSort } from "../src/mergeSort.js";
 
 describe("Merge Sort", () => {
   it("should return an empty array if empty array is passed", () => {

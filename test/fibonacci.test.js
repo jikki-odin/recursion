@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 
-import { fibs, fibsRec } from "./recursion.js";
+import { fibs, fibsRec } from "../src/fibonacci.js";
 
 describe("Fibonnacci - Iterative", () => {
   it("should return an empty array if N < 0", () => {
